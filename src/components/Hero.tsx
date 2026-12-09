@@ -2,7 +2,7 @@ import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { profile, projects, type ProfileId } from '../data/portfolio';
 import { useSmoothScroll } from '../hooks/smoothScroll';
-import { EASE, Magnetic, Particles } from './fx';
+import { Magnetic, Particles } from './fx';
 import { SeriesMark } from './Poster';
 
 export default function Hero({ onPlay }: { onPlay: () => void; onResume: () => void; profileId: ProfileId }) {
